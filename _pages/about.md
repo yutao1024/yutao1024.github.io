@@ -181,6 +181,9 @@ Hao Wang, **Tao Yu\*,†**, Liuzhou Zhang, HeXin Wang, Haopeng Jin, Yuxuan Zhou,
 
 ## Others
 
+- <br> **AAAI 2027**, [Delta-JEPA: Transition-Geometry Regularization for Action-Sensitive World Models](https://arxiv.org/abs/2606.31232)      
+Zhenghao Zhang, Yuanxiang Wang, Zhenyu Guan, Yujia Yang, Bingkang Shi, Tianyu Zong, Hongzhu Yi, Guoqing Chao, Xingchen Chen, Tiankun Yang, Chenxi Bao, **Tao Yu**, Jingjing Zhou, Jungang Xu
+
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Sunbeam23333/HIMMEL?style=social) <br> **NeurIPS 2026**, [HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding](https://arxiv.org/abs/2605.08158)      
 Haopeng Jin, Wenlong Zhao, **Tao Yu**, Tiankun Yang, Zhenyu Guan, ShiQuan Dong, Yujia Yang, Chubin Chen, Hongzhu Yi, Jinwen Luo
 
