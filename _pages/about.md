@@ -181,6 +181,9 @@ Hao Wang, **Tao Yu\*,†**, Liuzhou Zhang, HeXin Wang, Haopeng Jin, Yuxuan Zhou,
 
 ## Others
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Alchemist-Jo/tempo-zero-code?style=social) <br> **ICLR 2027**, [Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning](https://arxiv.org/abs/2610.32433)      
+Jingmin Zhu, Yanyan Zou, Xiuyu Li, James Bailey, Dinh Phung, **Tao Yu**, Yunyun Hou, Jun Liu, Jun Zhou, Sirui Wang, Nan Duan, Jiachen Liu, Qiuhong Ke
+
 - <br> **AAAI 2027**, [Delta-JEPA: Transition-Geometry Regularization for Action-Sensitive World Models](https://arxiv.org/abs/2606.31232)      
 Zhenghao Zhang, Yuanxiang Wang, Zhenyu Guan, Yujia Yang, Bingkang Shi, Tianyu Zong, Hongzhu Yi, Guoqing Chao, Xingchen Chen, Tiankun Yang, Chenxi Bao, **Tao Yu**, Jingjing Zhou, Jungang Xu
 
